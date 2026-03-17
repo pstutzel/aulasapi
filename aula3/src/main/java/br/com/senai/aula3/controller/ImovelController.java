@@ -7,9 +7,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import br.com.senai.aula3.entity.Imovel;
-import br.com.senai.aula3.entity.Proprietario;
+
 import br.com.senai.aula3.repository.ImovelRepository;
-import br.com.senai.aula3.repository.ProprietarioRepository;
+
 
 @RestController
 @RequestMapping("/imoveis")
